@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Friendship Gift QR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🤝 Friendship Gift QR</h1>
+
+<div class="card">
+  <h2>👛 Wallet</h2>
+  <p>Total Points: <b id="wallet">0</b></p>
+</div>
+
+<div class="card">
+  <h2>Create Gift QR</h2>
+
+  <select id="points">
+    <option value="20">20 Friendship Points</option>
+    <option value="100">100 Friendship Points</option>
+  </select>
+
+  <br><br>
+  <button onclick="createQR()">Create Gift QR</button>
+  <div id="qrcode"></div>
+</div>
+
+<div class="card">
+  <h2>Scan Gift QR</h2>
+  <input type="text" id="scanInput" placeholder="Paste QR Code ID here">
+  <button onclick="scanQR()">Scan & Claim</button>
+  <p id="result"></p>
+</div>
+
+<footer class="footer">
+  <p>Developed by <b>Dnyaneshwar Kumbhar</b> ❤️</p>
+  <p>© <span id="year"></span> Friendship Gift QR</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
